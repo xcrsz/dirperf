@@ -11,10 +11,7 @@ something specific: the filesystem, the kernel's directory read, per-file
 metadata lookup, the open path, the data read, userland sorting, or the file
 manager's own configuration.
 
-It was written for FreeBSD and GhostBSD on ZFS, and it runs on Linux and the
-other BSDs so that the same directory can be measured on two systems and the
-two reports diffed. That comparison is the strongest evidence a bug report can
-carry.
+It was written for FreeBSD and GhostBSD on ZFS.
 
 `dirperf` only reads. It never writes to the directory under test.
 
