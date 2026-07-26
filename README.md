@@ -18,6 +18,23 @@ carry.
 
 `dirperf` only reads. It never writes to the directory under test.
 
+## Installation
+
+Clone the repository, make the binary executable, and install it into your system's executable search path:
+
+```sh
+git clone https://github.com/xcrsz/dirperf
+cd dirperf
+chmod +x dirperf
+sudo mv dirperf /usr/local/bin/
+```
+
+Verify the installation:
+
+```sh
+dirperf -h
+```
+
 ## Usage
 
 ```
